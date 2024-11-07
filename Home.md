@@ -1,0 +1,3 @@
+Welcome to the SandBlocks Wiki!
+---
+This Wiki is your go-to resource for understanding and navigating the Sandblocks project. Here, you’ll find comprehensive documentation, tutorials, and insights into the development of robust, modular microelectronic IPs. Whether you're interested in architectural design, exploring PPA (Power, Performance, Area) optimization strategies, or learning about the tools and techniques used in ASIC flows, this Wiki is built to support your journey.
